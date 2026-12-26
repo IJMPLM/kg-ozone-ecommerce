@@ -88,7 +88,7 @@ flowchart LR
 
 | Member | Role | Contributions |
 |---|---|---|
-| **Iwag, John Michael** *(Leader)* | Leader | Full Stack, Backend Lead, Project Management, Database |
+| **Iwag, John Michael** | Backend and Team Lead | Full Stack, Project Management, Database |
 | Reyes, John Andrei | Frontend Lead | Frontend |
 | Diesta, Raymart | Frontend | Frontend |
 | Domingo, Fiona | Frontend | Frontend |
