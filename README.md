@@ -114,14 +114,13 @@ Setup commands for this project were not documented at archive time. If you'd li
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/[Insert Username]/kg-ozone-ecommerce.git
+git clone https://github.com/IJMPLM/kg-ozone-ecommerce.git
 cd kg-ozone-ecommerce
 
 # 2. Configure your PostgreSQL connection
 #    (create the database and update the JDBC connection settings — see source for details)
 
 # 3. Build & deploy the WAR to Tomcat, then start Tomcat
-#    [Insert exact build/deploy commands here]
 ```
 
 > **Note:** This repository is archived and setup commands were not preserved. Open an issue if you need help getting it running.
@@ -135,4 +134,3 @@ cd kg-ozone-ecommerce
 | | |
 |---|---|
 | **Status** | **Archived** — completed as an academic final project; read-only |
-| **License** | [Insert License Here] |
